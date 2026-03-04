@@ -62,9 +62,13 @@
       align-items:center;
       justify-content:center;
       overflow:hidden;
-      font-size:32px;
-      font-weight:700;
-      color:var(--accent);
+    }
+
+    .logo-large img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      animation: floaty 5.2s ease-in-out infinite;
     }
 
     @keyframes floaty{
@@ -207,7 +211,9 @@
   <!-- Home View -->
   <div class="home-view" id="homeView">
     <div class="home-content">
-      <div class="logo-large">🔐</div>
+      <div class="logo-large">
+        <img src="STHead.png" alt="Safe Unlocker" />
+      </div>
       <h1>Safe Unlocker</h1>
       <p>Connect with our AI assistant for instant support and guidance.</p>
       <button class="start-call-btn" id="startCallBtn">Start Call</button>
